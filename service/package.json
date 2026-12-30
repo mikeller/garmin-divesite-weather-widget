@@ -23,7 +23,7 @@
     "moment-timezone": "^0.6.6"
   },
   "devDependencies": {
-    "nodemon": "^3.1.14"
+    "nodemon": "^3.1.15"
   },
   "nodemonConfig": {
     "ignore": [
